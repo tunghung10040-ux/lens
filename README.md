@@ -1,78 +1,88 @@
-<p align="center"><img src="assets/icon.png" width="128" alt="Lens"></p>
-<h1 align="center">Lens</h1>
-<p align="center">Quét chữ, lấy mã màu và đo pixel ngay trên màn hình. Xử lý offline 100%.<br>
-Grab text, colors and pixel sizes from your screen. 100% offline processing.</p>
+# Lens
 
-<p align="center">
-  🌐 <b>Ngôn ngữ / Language:</b> <a href="#tiếng-việt">Tiếng Việt</a> | <a href="#english">English</a>
-</p>
+**Quét chữ, lấy mã màu và đo pixel ngay trên màn hình, xử lý hoàn toàn trên máy tính của bạn.**  
+*Grab text, colors and pixel sizes right from your screen, processed 100% locally on your computer.*
 
-<p align="center">
-  📥 <b><a href="https://github.com">Tải về phiên bản mới nhất / Download Latest (v1.0.0)</a></b>
-</p>
+🌐 **Ngôn ngữ / Language:** [Tiếng Việt](#tiếng-việt) | [English](#english)
 
-<!-- Ảnh giao diện: chụp thanh công cụ, lưu thành assets/toolbar.png rồi bỏ chú thích dòng dưới -->
-<!-- <p align="center"><img src="assets/toolbar.png" alt="Lens toolbar"></p> -->
+📥 **[Tải về phiên bản mới nhất / Download Latest](https://github.com/tunghung10040-ux/lens/releases/latest)** (20,6 MB)
+
+<!-- Kéo thả ảnh giao diện vào đây khi soạn README trên GitHub / Drag your screenshot here -->
 
 ---
 
 ## Tiếng Việt
 
-### Tính năng
-- **Quét chữ (OCR):** tiếng Việt, Anh, Trung giản thể; tự copy, giữ bố cục dòng.
-- **Ống hút màu:** kính lúp từng pixel, mã HEX, RGB, HSL.
-- **Thước đo:** kéo chuột để đo rộng x cao.
-- Lịch sử 10 chữ và 10 màu, phím tắt tùy chỉnh, giao diện Việt/Anh.
+### Giới thiệu
+Lens là công cụ nhỏ chạy ở khay hệ thống. Bấm một phím tắt, thanh công cụ hiện ra để bạn quét chữ từ ảnh, PDF khóa copy, video hay cửa sổ phần mềm, lấy mã màu hoặc đo kích thước. Ảnh và chữ được xử lý offline trên máy tính Windows 10/11 (64-bit).
 
-### Cài đặt & Kiểm tra tệp
-1. Tải trực tiếp tệp **[Lens-1.0.0.zip](https://github.com)** (hoặc xem tại mục [Releases](https://github.com)) và giải nén.
-2. **Mã kiểm tra toàn vẹn (SHA256):**
-   ```text
-   1C62C44B80084F918CC9C483A504CE0B79D874C8A265044B3C99DB966B76B426
-   ```
-   *(Bạn có thể kiểm tra bằng lệnh PowerShell: `Get-FileHash "Lens-1.0.0.zip" -Algorithm SHA256`)*
-3. Chạy `LensSetup-1.0.0.exe`. Không cần quyền Admin, không cần cài thêm phần mềm.
-4. Nếu Windows SmartScreen cảnh báo: bấm **More info > Run anyway** (app chưa được ký số).
+### Tính năng nổi bật
+* **Quét chữ (OCR):** Tiếng Việt, Anh, Trung giản thể; tự copy và giữ bố cục dòng.
+* **Ống hút màu:** Kính lúp soi từng pixel, mã HEX, RGB, HSL.
+* **Thước đo:** Kéo chuột để đo chiều rộng x chiều cao.
+* **Xử lý tài liệu khó:** Lọc watermark mờ và bỏ mộc đỏ.
+* **Tiện ích:** Lịch sử 10 chữ và 10 màu, đổi phím tắt, khởi động cùng Windows.
+* **Giao diện & Ngôn ngữ:** Giao diện tối, Tiếng Việt và Tiếng Anh.
 
-### Cách dùng
-Bấm `Ctrl+Shift+L` hoặc icon ở khay, rồi chọn **1** Quét chữ, **2** Màu, **3** Thước. `Esc` để hủy.
+### Hướng dẫn sử dụng
+1. **Cài đặt:** Giải nén tệp `Lens-1.0.0.zip` và chạy `LensSetup-1.0.0.exe` (không cần quyền Admin). Nếu Windows SmartScreen hiện cảnh báo, bấm **More info** -> **Run anyway**.
+2. **Mở Lens:** Bấm `Ctrl+Shift+L` hoặc icon Lens ở khay hệ thống *(có thể nằm trong mũi tên `^`)*.
+3. **Chọn chế độ:** `1` Quét chữ, `2` Màu, `3` Thước. Nhấn `Esc` để hủy.
+4. **Lấy kết quả:**
+   * Quét chữ: khoanh vùng, thả chuột, rồi dán bằng `Ctrl+V`.
+   * Màu: click để copy HEX, phím `R` copy RGB, phím `H` copy HSL, phím mũi tên nhích từng pixel.
+   * Thước: kéo để đo, thả ra là kích thước được copy.
+5. **Cài đặt thêm:** Chuột phải vào icon ở khay để xem lịch sử, đổi phím tắt, bật/tắt bộ lọc, cập nhật và góp ý.
+
+### Lưu ý & Câu hỏi thường gặp
+* **Quyền riêng tư:** Ảnh màn hình và chữ quét được không tải lên mạng. Lens chỉ kết nối mạng để kiểm tra cập nhật và khi bạn bấm gửi góp ý. Xem [PRIVACY.md](PRIVACY.md).
+* **Có cần cài Tesseract không?** Không, bộ cài đã kèm sẵn.
+* **Đọc sai chữ?** OCR có thể sai dấu, nhất là chữ nhỏ, mờ hoặc đè lên hình. Hãy phóng to tài liệu, khoanh sát vùng chữ và kiểm tra lại nội dung quan trọng.
+* **Mất chữ màu nhạt?** Tắt **Lọc watermark** trong menu khay.
+* **Chữ viết tay:** Lens không được thiết kế để đọc chữ viết tay.
+* **Phím tắt không hoạt động?** Đổi trong menu khay -> **Cài đặt phím tắt**.
 
 ### 🛠️ Công cụ trực tuyến miễn phí khác
 Khám phá thêm bộ công cụ tiện ích web hoàn toàn miễn phí tại **[Bokkie Tools](https://workers.dev)** — hỗ trợ xử lý nhanh nhiều tác vụ trực tiếp trên trình duyệt mà không cần cài đặt.
+
+### Ghi công & Bản quyền
+Phát triển bởi **Bokkie** theo giấy phép [MIT License](LICENSE). Nhận diện chữ bằng **Tesseract OCR** (Apache-2.0). Xem [thành phần bên thứ ba](THIRD_PARTY_NOTICES.md).
 
 ---
 
 ## English
 
-### Features
-- **OCR:** Vietnamese, English, Simplified Chinese; auto-copy, keeps line layout.
-- **Color picker:** pixel magnifier with HEX, RGB, HSL.
-- **Pixel ruler:** drag to measure width x height.
-- History of 10 texts and 10 colors, custom shortcut, Vietnamese/English UI.
+### Overview
+Lens is a small system tray tool. Press one shortcut and a toolbar appears, letting you copy text from images, copy-protected PDFs, videos or app windows, pick colors, or measure sizes. Screenshots and text are processed offline on Windows 10/11 (64-bit).
 
-### Install & File Verification
-1. Download **[Lens-1.0.0.zip](https://github.com)** directly (or visit [Releases](https://github.com)) and extract it.
-2. **SHA256 Checksum:**
-   ```text
-   1C62C44B80084F918CC9C483A504CE0B79D874C8A265044B3C99DB966B76B426
-   ```
-   *(Verify in PowerShell using: `Get-FileHash "Lens-1.0.0.zip" -Algorithm SHA256`)*
-3. Run `LensSetup-1.0.0.exe`. No admin rights or extra software needed.
-4. If Windows SmartScreen warns: click **More info > Run anyway** (the app is not code-signed).
+### Key Features
+* **OCR:** Vietnamese, English and Simplified Chinese; auto-copy with line layout preserved.
+* **Color picker:** Pixel magnifier with HEX, RGB and HSL.
+* **Pixel ruler:** Drag to measure width x height.
+* **Difficult documents:** Faint watermark filter and red stamp removal.
+* **Handy extras:** History of 10 texts and 10 colors, custom shortcut, start with Windows.
+* **UI & Languages:** Dark theme, Vietnamese and English.
 
-### Usage
-Press `Ctrl+Shift+L` or click the tray icon, then choose **1** OCR, **2** Color, **3** Ruler. `Esc` cancels.
+### How to Use
+1. **Install:** Extract `Lens-1.0.0.zip` and run `LensSetup-1.0.0.exe` (no Admin rights required). If Windows SmartScreen warns you, click **More info** -> **Run anyway**.
+2. **Open Lens:** Press `Ctrl+Shift+L` or click the Lens tray icon *(it may be under the `^` arrow)*.
+3. **Pick a mode:** `1` OCR, `2` Color, `3` Ruler. Press `Esc` to cancel.
+4. **Get the result:**
+   * OCR: drag over the area, release, then paste with `Ctrl+V`.
+   * Color: click to copy HEX, `R` copies RGB, `H` copies HSL, arrow keys nudge one pixel.
+   * Ruler: drag to measure; the size is copied on release.
+5. **More options:** Right-click the tray icon for history, shortcut, filters, updates and feedback.
+
+### Notes & FAQ
+* **Privacy:** Screenshots and recognized text are never uploaded. Lens only goes online to check for updates and when you send feedback. See [PRIVACY.md](PRIVACY.md).
+* **Do I need to install Tesseract?** No, it is bundled.
+* **Wrong text?** OCR can misread diacritics, especially on small, faint or busy backgrounds. Zoom in, select closely around the text, and check important content.
+* **Light text missing?** Turn off the **watermark filter** in the tray menu.
+* **Handwriting:** Lens is not designed to read handwriting.
+* **Shortcut not working?** Change it from the tray menu -> **Shortcut settings**.
 
 ### 🛠️ More Free Online Tools
 Explore more free web utilities at **[Bokkie Tools](https://workers.dev)** — fast, browser-based tools with no installation required.
 
----
-
-## Build từ mã nguồn / Build from source
-1. Cài Tesseract 5 (64-bit) / Install Tesseract 5 (64-bit).
-2. Chép `links.example.txt` thành `links.txt` / Copy `links.example.txt` to `links.txt`.
-3. Chạy / Run `build.bat`.
-4. Mở / Open `Lens.iss` bằng Inno Setup 6, bấm / press `Ctrl+F9`.
-
-## Giấy phép / License
-[MIT](LICENSE) · [Thành phần bên thứ ba / Third-party](THIRD_PARTY_NOTICES.md) · [Quyền riêng tư / Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md)
+### Credits & License
+Developed by **Bokkie** under the [MIT License](LICENSE). Text recognition by **Tesseract OCR** (Apache-2.0). See [third-party notices](THIRD_PARTY_NOTICES.md).
