@@ -1,3 +1,4 @@
+
 # Lens
 
 **Quét chữ, lấy mã màu và đo pixel ngay trên màn hình, xử lý hoàn toàn trên máy tính của bạn.**  
@@ -8,6 +9,7 @@
 📥 **[Tải về phiên bản mới nhất / Download Latest](https://github.com/tunghung10040-ux/lens/releases/latest)** (20,6 MB)
 
 <!-- Kéo thả ảnh giao diện vào đây khi soạn README trên GitHub / Drag your screenshot here -->
+<img width="800" height="340" alt="lens" src="https://github.com/user-attachments/assets/c0d7293b-7611-4f5c-a518-20454d6126b4" />
 
 ---
 
