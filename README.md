@@ -45,7 +45,7 @@ Lens là công cụ nhỏ chạy ở khay hệ thống. Bấm một phím tắt,
 * **Phím tắt không hoạt động?** Đổi trong menu khay -> **Cài đặt phím tắt**.
 
 ### 🛠️ Công cụ trực tuyến miễn phí khác
-Khám phá thêm bộ công cụ tiện ích web hoàn toàn miễn phí tại **[Bokkie Tools](https://workers.dev)** — hỗ trợ xử lý nhanh nhiều tác vụ trực tiếp trên trình duyệt mà không cần cài đặt.
+Khám phá thêm bộ công cụ tiện ích web hoàn toàn miễn phí tại **[Bokkie Tools](https://tools.bokkie.workers.dev/#/)** — hỗ trợ xử lý nhanh nhiều tác vụ trực tiếp trên trình duyệt mà không cần cài đặt.
 
 ### Ghi công & Bản quyền
 Phát triển bởi **Bokkie** theo giấy phép [MIT License](LICENSE). Nhận diện chữ bằng **Tesseract OCR** (Apache-2.0). Xem [thành phần bên thứ ba](THIRD_PARTY_NOTICES.md).
@@ -84,7 +84,7 @@ Lens is a small system tray tool. Press one shortcut and a toolbar appears, lett
 * **Shortcut not working?** Change it from the tray menu -> **Shortcut settings**.
 
 ### 🛠️ More Free Online Tools
-Explore more free web utilities at **[Bokkie Tools](https://workers.dev)** — fast, browser-based tools with no installation required.
+Explore more free web utilities at **[Bokkie Tools](https://tools.bokkie.workers.dev/#/)** — fast, browser-based tools with no installation required.
 
 ### Credits & License
 Developed by **Bokkie** under the [MIT License](LICENSE). Text recognition by **Tesseract OCR** (Apache-2.0). See [third-party notices](THIRD_PARTY_NOTICES.md).
