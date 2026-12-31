@@ -1,4 +1,3 @@
-<p align="center"><img src="assets/icon.png" width="128" alt="Lens"></p>
 <h1 align="center">Lens</h1>
 <p align="center">Quét chữ, lấy mã màu và đo pixel ngay trên màn hình. Xử lý offline 100%.<br>
 Grab text, colors and pixel sizes from your screen. 100% offline processing.</p>
