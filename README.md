@@ -8,6 +8,7 @@
 📥 **[Tải về phiên bản mới nhất / Download Latest](https://github.com/tunghung10040-ux/lens/releases/latest)** (20,6 MB)
 
 <!-- Kéo thả ảnh giao diện vào đây khi soạn README trên GitHub / Drag your screenshot here -->
+<img width="800" height="340" alt="lens" src="https://github.com/user-attachments/assets/71ff84f9-879a-4e08-a76c-dbbc5feb462e" />
 
 ---
 
